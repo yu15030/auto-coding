@@ -26,7 +26,7 @@ tokio-util = { version = "0.7.13", features = ["rt"] }
 strum = "0.27.1"
 strum_macros = "0.27.1"
 futures = "0.3.31"
-swiftide = { version = "0.31", features = [
+swiftide = { version = "0.32", features = [
   "openai",
   "tree-sitter",
   "ollama",
@@ -114,7 +114,7 @@ test-log = { version = "0.2.17", features = ["trace"] }
 insta = "1.42.2"
 assert_cmd = "2.0.17"
 predicates = "3.1.3"
-swiftide = { version = "0.31", features = ["test-utils"] }
+swiftide = { version = "0.32", features = ["test-utils"] }
 mockall = "0.13.1"
 rexpect = "0.6.0"
 
