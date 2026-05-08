@@ -73,7 +73,7 @@ clap = { version = "4.5.38", features = ["derive"] }
 tera = "1.20.0"
 rust-embed = { version = "8.7.0", features = ["debug-embed"] }
 ratatui-splash-screen = "0.1.4"
-reqwest = { version = "0.12.12", features = [
+reqwest = { version = "0.12.24", features = [
   "rustls-tls",
   "charset",
   "http2",
