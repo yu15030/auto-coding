@@ -86,7 +86,7 @@ tempfile = { version = "3.20.0" }
 backoff = "0.4.0"
 copypasta = "0.10.1"
 strip-ansi-escapes = "0.2.1"
-inquire = "0.7.5"
+inquire = "0.9.4"
 config = { version = "0.15.6", features = ["toml", "convert-case"] }
 dyn-clone = "1.0.18"
 shell-escape = "0.1.5"
